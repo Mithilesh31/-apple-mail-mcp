@@ -1,4 +1,31 @@
-<!-- mcp-name: io.github.parasxos/apple-mail-mcp -->
+🎓 Academic Project Details
+
+Project Title: Apple Mail MCP
+
+Group Members:
+
+Name	Enrolment Number
+Mithilesh Desale	23101441010
+Naincy Goreja	2301441011
+
+Project Guide: BRIJESH Munjiyasara
+
+Technologies Used
+
+* Programming Language: Python
+* Protocol: Model Context Protocol (MCP)
+* Platform: macOS
+* Email Client: Apple Mail
+* Database: SQLite
+* Package Management: uv / pipx
+* Version Control: Git and GitHub
+* Testing: Automated Python Tests
+
+Project Overview
+
+Apple Mail MCP is a locally running Model Context Protocol server that enables AI assistants to interact with Apple Mail. It provides functionalities for searching, reading, sending, scheduling and organizing emails through AI-powered clients while prioritizing local data processing and privacy.
+
+<!-- mcp-name: io.github.mithilesh/apple-mail-mcp -->
 <div align="center">
 
 # ✉️ apple-mail-mcp
